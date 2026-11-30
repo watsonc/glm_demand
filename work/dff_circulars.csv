@@ -1,0 +1,126 @@
+dff_week,item,promo,ad_price,price_without_promo,product_id,rel_week,week,Q,Q_over_median,pbar,pmed
+17,Star-Kist chunk light tuna in oil or water,clip_coupon,0.59,,50330,-2,15,9294.0,1.0472112676056338,0.8655405405405407,0.89
+17,Star-Kist chunk light tuna in oil or water,clip_coupon,0.59,,50330,-1,16,13255.0,1.4935211267605635,0.8593055555555557,0.89
+17,Star-Kist chunk light tuna in oil or water,clip_coupon,0.59,,50330,0,17,118258.0,13.324845070422535,0.7745205479452054,0.75
+17,Star-Kist chunk light tuna in oil or water,clip_coupon,0.59,,50330,1,18,5894.0,0.6641126760563381,0.9364383561643835,0.97
+17,Star-Kist chunk light tuna in oil or water,clip_coupon,0.59,,50330,2,19,5647.0,0.6362816901408451,0.9381333333333332,0.97
+17,Star-Kist chunk light tuna in oil or water,clip_coupon,0.59,,50280,-2,15,2623.0,0.9664701547531319,0.8440540540540541,0.89
+17,Star-Kist chunk light tuna in oil or water,clip_coupon,0.59,,50280,-1,16,3679.0,1.3555637435519527,0.8411111111111111,0.89
+17,Star-Kist chunk light tuna in oil or water,clip_coupon,0.59,,50280,0,17,32135.0,11.840456890198968,0.7497260273972604,0.75
+17,Star-Kist chunk light tuna in oil or water,clip_coupon,0.59,,50280,1,18,1868.0,0.68828297715549,0.8963013698630136,0.97
+17,Star-Kist chunk light tuna in oil or water,clip_coupon,0.59,,50280,2,19,1986.0,0.7317612380250552,0.9049333333333333,0.97
+18,Heritage House chunk light tuna in water or oil,super_coupon,0.09,0.49,50402,-2,16,5350.0,47.767857142857146,0.8255555555555555,0.87
+18,Heritage House chunk light tuna in water or oil,super_coupon,0.09,0.49,50402,-1,17,3400.0,30.357142857142858,0.8235616438356164,0.87
+18,Heritage House chunk light tuna in water or oil,super_coupon,0.09,0.49,50402,0,18,102773.0,917.6160714285714,0.4900000000000002,0.49
+18,Heritage House chunk light tuna in water or oil,super_coupon,0.09,0.49,50402,1,19,7432.0,66.35714285714286,0.8234666666666667,0.87
+18,Heritage House chunk light tuna in water or oil,super_coupon,0.09,0.49,50402,2,20,12051.0,107.59821428571429,0.7440277777777777,0.79
+18,Heritage House chunk light tuna in water or oil,super_coupon,0.09,0.49,50400,-2,16,1381.0,0.38661814109742443,0.8248611111111112,0.87
+18,Heritage House chunk light tuna in water or oil,super_coupon,0.09,0.49,50400,-1,17,1021.0,0.2858342665173572,0.8235616438356164,0.87
+18,Heritage House chunk light tuna in water or oil,super_coupon,0.09,0.49,50400,0,18,37462.0,10.487681970884658,0.4900000000000002,0.49
+18,Heritage House chunk light tuna in water or oil,super_coupon,0.09,0.49,50400,1,19,2498.0,0.6993281075027995,0.8234666666666667,0.87
+18,Heritage House chunk light tuna in water or oil,super_coupon,0.09,0.49,50400,2,20,3484.0,0.975363941769317,0.7440277777777777,0.79
+24,Chicken of the Sea chunk light tuna in water or oil,clip_coupon,0.49,0.79,50205,-2,22,3655.0,0.718498132494594,0.9002702702702702,0.94
+24,Chicken of the Sea chunk light tuna in water or oil,clip_coupon,0.49,0.79,50205,-1,23,9075.0,1.7839591114605857,0.8988157894736845,0.94
+24,Chicken of the Sea chunk light tuna in water or oil,clip_coupon,0.49,0.79,50205,0,24,254529.0,50.03518773343818,0.7796103896103895,0.79
+24,Chicken of the Sea chunk light tuna in water or oil,clip_coupon,0.49,0.79,50205,1,25,2856.0,0.5614310988794967,0.8998684210526314,0.94
+24,Chicken of the Sea chunk light tuna in water or oil,clip_coupon,0.49,0.79,50205,2,26,2252.0,0.44269707096520544,0.8971052631578946,0.94
+24,Chicken of the Sea chunk light tuna in water or oil,clip_coupon,0.49,0.79,50200,-2,22,1649.0,0.9358683314415437,0.9002702702702702,0.94
+24,Chicken of the Sea chunk light tuna in water or oil,clip_coupon,0.49,0.79,50200,-1,23,2650.0,1.503972758229285,0.8988157894736845,0.94
+24,Chicken of the Sea chunk light tuna in water or oil,clip_coupon,0.49,0.79,50200,0,24,84057.0,47.705448354143016,0.7796103896103895,0.79
+24,Chicken of the Sea chunk light tuna in water or oil,clip_coupon,0.49,0.79,50200,1,25,1246.0,0.7071509648127128,0.8998684210526314,0.94
+24,Chicken of the Sea chunk light tuna in water or oil,clip_coupon,0.49,0.79,50200,2,26,1129.0,0.6407491486946651,0.8971052631578946,0.94
+24,Geisha solid white tuna,shelf,1.39,,50460,-2,22,2179.0,0.7912127814088599,1.4864864864864866,1.45
+24,Geisha solid white tuna,shelf,1.39,,50460,-1,23,3001.0,1.0896877269426288,1.485526315789474,1.45
+24,Geisha solid white tuna,shelf,1.39,,50460,0,24,8094.0,2.9389978213507626,1.39,1.39
+24,Geisha solid white tuna,shelf,1.39,,50460,1,25,4531.0,1.6452432824981844,1.39,1.39
+24,Geisha solid white tuna,shelf,1.39,,50460,2,26,3341.0,1.2131445170660857,1.39,1.39
+40,Bumble Bee chunk light tuna in oil or water,shelf,0.69,,50045,-2,38,4267.0,0.8090633295411452,0.9058441558441559,0.94
+40,Bumble Bee chunk light tuna in oil or water,shelf,0.69,,50045,-1,39,4684.0,0.888130451270383,0.9029487179487179,0.94
+40,Bumble Bee chunk light tuna in oil or water,shelf,0.69,,50045,0,40,35714.0,6.77171027682973,0.6899999999999997,0.69
+40,Bumble Bee chunk light tuna in oil or water,shelf,0.69,,50045,1,41,2795.0,0.5299582859309822,0.9044155844155845,0.94
+40,Bumble Bee chunk light tuna in oil or water,shelf,0.69,,50045,2,42,3995.0,0.7574895714827455,0.9064556962025314,0.94
+40,Bumble Bee chunk light tuna in oil or water,shelf,0.69,,50050,-2,38,1423.0,0.8773119605425401,0.9058441558441559,0.94
+40,Bumble Bee chunk light tuna in oil or water,shelf,0.69,,50050,-1,39,1658.0,1.0221948212083847,0.9029487179487179,0.94
+40,Bumble Bee chunk light tuna in oil or water,shelf,0.69,,50050,0,40,12148.0,7.489519112207152,0.6899999999999997,0.69
+40,Bumble Bee chunk light tuna in oil or water,shelf,0.69,,50050,1,41,1054.0,0.6498150431565968,0.9044155844155845,0.94
+40,Bumble Bee chunk light tuna in oil or water,shelf,0.69,,50050,2,42,1364.0,0.840937114673243,0.9064556962025314,0.94
+54,Star Kist chunk light tuna in water or oil,super_coupon,0.29,0.79,50330,-2,52,4675.0,0.5267605633802817,0.9253164556962021,0.97
+54,Star Kist chunk light tuna in water or oil,super_coupon,0.29,0.79,50330,-1,53,10135.0,1.1419718309859155,0.9253164556962021,0.97
+54,Star Kist chunk light tuna in water or oil,super_coupon,0.29,0.79,50330,0,54,282012.0,31.776,0.7806172839506171,0.79
+54,Star Kist chunk light tuna in water or oil,super_coupon,0.29,0.79,50330,1,55,13186.0,1.4857464788732395,0.780886075949367,0.79
+54,Star Kist chunk light tuna in water or oil,super_coupon,0.29,0.79,50330,2,56,6932.0,0.7810704225352113,0.9258749999999998,0.97
+54,Star Kist chunk light tuna in water or oil,super_coupon,0.29,0.79,50280,-2,52,1779.0,0.6554900515843773,0.9253164556962021,0.97
+54,Star Kist chunk light tuna in water or oil,super_coupon,0.29,0.79,50280,-1,53,3158.0,1.163596168017686,0.9253164556962021,0.97
+54,Star Kist chunk light tuna in water or oil,super_coupon,0.29,0.79,50280,0,54,101459.0,37.383566691230655,0.7806172839506171,0.79
+54,Star Kist chunk light tuna in water or oil,super_coupon,0.29,0.79,50280,1,55,3958.0,1.458364038319823,0.780886075949367,0.79
+54,Star Kist chunk light tuna in water or oil,super_coupon,0.29,0.79,50280,2,56,2278.0,0.8393515106853353,0.9258749999999998,0.97
+56,Bumble Bee chunk light tuna in water or oil,bonus_buy,0.79,,50045,-2,54,1429.0,0.2709518392112249,0.9090123456790121,0.94
+56,Bumble Bee chunk light tuna in water or oil,bonus_buy,0.79,,50045,-1,55,5725.0,1.0855138414865377,0.9094936708860759,0.94
+56,Bumble Bee chunk light tuna in water or oil,bonus_buy,0.79,,50045,0,56,18106.0,3.433067880166856,0.7804999999999997,0.79
+56,Bumble Bee chunk light tuna in water or oil,bonus_buy,0.79,,50045,1,57,20567.0,3.8996966249525977,0.7804999999999999,0.79
+56,Bumble Bee chunk light tuna in water or oil,bonus_buy,0.79,,50045,2,58,3820.0,0.7243079256731134,0.7806172839506171,0.79
+56,Bumble Bee chunk light tuna in water or oil,bonus_buy,0.79,,50050,-2,54,586.0,0.36128236744759556,0.9090123456790121,0.94
+56,Bumble Bee chunk light tuna in water or oil,bonus_buy,0.79,,50050,-1,55,1977.0,1.218865598027127,0.9094936708860759,0.94
+56,Bumble Bee chunk light tuna in water or oil,bonus_buy,0.79,,50050,0,56,5928.0,3.6547472256473488,0.7804999999999997,0.79
+56,Bumble Bee chunk light tuna in water or oil,bonus_buy,0.79,,50050,1,57,5711.0,3.520961775585697,0.7804999999999999,0.79
+56,Bumble Bee chunk light tuna in water or oil,bonus_buy,0.79,,50050,2,58,1371.0,0.845252774352651,0.7806172839506171,0.79
+58,Star Kist chunk light tuna in oil or water,bonus_buy,0.69,,50330,-2,56,6932.0,0.7810704225352113,0.9258749999999998,0.97
+58,Star Kist chunk light tuna in oil or water,bonus_buy,0.69,,50330,-1,57,12822.0,1.4447323943661972,0.9268749999999997,0.97
+58,Star Kist chunk light tuna in oil or water,bonus_buy,0.69,,50330,0,58,60216.0,6.784901408450704,0.6875308641975304,0.69
+58,Star Kist chunk light tuna in oil or water,bonus_buy,0.69,,50330,1,59,24852.0,2.800225352112676,0.6899999999999996,0.69
+58,Star Kist chunk light tuna in oil or water,bonus_buy,0.69,,50330,2,60,15155.0,1.707605633802817,0.6899999999999996,0.69
+58,Star Kist chunk light tuna in oil or water,bonus_buy,0.69,,50280,-2,56,2278.0,0.8393515106853353,0.9258749999999998,0.97
+58,Star Kist chunk light tuna in oil or water,bonus_buy,0.69,,50280,-1,57,3569.0,1.315033161385409,0.9268749999999997,0.97
+58,Star Kist chunk light tuna in oil or water,bonus_buy,0.69,,50280,0,58,16528.0,6.0899042004421515,0.6875308641975304,0.69
+58,Star Kist chunk light tuna in oil or water,bonus_buy,0.69,,50280,1,59,7529.0,2.7741341193809874,0.6899999999999996,0.69
+58,Star Kist chunk light tuna in oil or water,bonus_buy,0.69,,50280,2,60,4734.0,1.744288872512896,0.6899999999999996,0.69
+75,Dominick's or Heritage House chunk light tuna in oil or water,shelf,0.49,,50400,-2,73,1637.0,0.45828667413213886,0.8114634146341463,0.85
+75,Dominick's or Heritage House chunk light tuna in oil or water,shelf,0.49,,50400,-1,74,1260.0,0.3527435610302352,0.8119277108433737,0.85
+75,Dominick's or Heritage House chunk light tuna in oil or water,shelf,0.49,,50400,0,75,29954.0,8.385778275475923,0.49000000000000044,0.49
+75,Dominick's or Heritage House chunk light tuna in oil or water,shelf,0.49,,50400,1,76,4103.0,1.148656215005599,0.8175308641975312,0.85
+75,Dominick's or Heritage House chunk light tuna in oil or water,shelf,0.49,,50400,2,77,974.0,0.2726763717805151,0.8185185185185189,0.85
+75,Dominick's or Heritage House chunk light tuna in oil or water,shelf,0.49,,50402,-2,73,5336.0,47.642857142857146,0.8195121951219513,0.85
+75,Dominick's or Heritage House chunk light tuna in oil or water,shelf,0.49,,50402,-1,74,3538.0,31.589285714285715,0.8198795180722893,0.85
+75,Dominick's or Heritage House chunk light tuna in oil or water,shelf,0.49,,50402,0,75,26820.0,239.46428571428572,0.49000000000000044,0.49
+75,Dominick's or Heritage House chunk light tuna in oil or water,shelf,0.49,,50402,1,76,994.0,8.875,0.8202469135802473,0.85
+75,Dominick's or Heritage House chunk light tuna in oil or water,shelf,0.49,,50402,2,77,518.0,4.625,0.8202469135802473,0.85
+105,Bumble Bee solid white tuna in water or oil,bonus_buy,1.5,,50028,-2,103,2152.0,1.0841309823677583,1.649012345679013,1.62
+105,Bumble Bee solid white tuna in water or oil,bonus_buy,1.5,,50028,-1,104,2735.0,1.3778337531486147,1.6355,1.62
+105,Bumble Bee solid white tuna in water or oil,bonus_buy,1.5,,50028,0,105,7090.0,3.5717884130982367,1.5010975609756099,1.5
+105,Bumble Bee solid white tuna in water or oil,bonus_buy,1.5,,50028,1,106,2706.0,1.3632241813602015,1.5197560975609756,1.5
+105,Bumble Bee solid white tuna in water or oil,bonus_buy,1.5,,50028,2,107,1932.0,0.9732997481108312,1.7504761904761903,1.71
+105,Bumble Bee solid white tuna in water or oil,bonus_buy,1.5,,50030,-2,103,581.0,1.0880149812734083,1.6625925925925928,1.62
+105,Bumble Bee solid white tuna in water or oil,bonus_buy,1.5,,50030,-1,104,669.0,1.252808988764045,1.6452500000000003,1.62
+105,Bumble Bee solid white tuna in water or oil,bonus_buy,1.5,,50030,0,105,1948.0,3.647940074906367,1.5025609756097562,1.5
+105,Bumble Bee solid white tuna in water or oil,bonus_buy,1.5,,50030,1,106,900.0,1.6853932584269662,1.5342682926829267,1.5
+105,Bumble Bee solid white tuna in water or oil,bonus_buy,1.5,,50030,2,107,456.0,0.8539325842696629,1.7441666666666669,1.71
+27,Starkist chunk light tuna in water or oil,shelf,0.69,,50330,-2,25,115123.0,12.971605633802817,0.6288157894736847,0.59
+27,Starkist chunk light tuna in water or oil,shelf,0.69,,50330,-1,26,24381.0,2.747154929577465,0.6267105263157898,0.59
+27,Starkist chunk light tuna in water or oil,shelf,0.69,,50330,0,27,92167.0,10.385014084507043,0.7156578947368418,0.69
+27,Starkist chunk light tuna in water or oil,shelf,0.69,,50330,1,28,25470.0,2.8698591549295775,0.715324675324675,0.69
+27,Starkist chunk light tuna in water or oil,shelf,0.69,,50330,2,29,5194.0,0.5852394366197183,0.9280281690140845,0.97
+27,Starkist chunk light tuna in water or oil,shelf,0.69,,50280,-2,25,33949.0,12.508843036109065,0.6076315789473689,0.59
+27,Starkist chunk light tuna in water or oil,shelf,0.69,,50280,-1,26,7000.0,2.5792188651436994,0.6189473684210531,0.59
+27,Starkist chunk light tuna in water or oil,shelf,0.69,,50280,0,27,26409.0,9.730655858511422,0.6915789473684207,0.69
+27,Starkist chunk light tuna in water or oil,shelf,0.69,,50280,1,28,7999.0,2.947310243183493,0.6858441558441555,0.69
+27,Starkist chunk light tuna in water or oil,shelf,0.69,,50280,2,29,1652.0,0.6086956521739131,0.8845070422535211,0.97
+74,Starkist chunk light tuna in oil or water,shelf,0.47,,50330,-2,72,86657.0,9.764169014084507,0.5900000000000006,0.59
+74,Starkist chunk light tuna in oil or water,shelf,0.47,,50330,-1,73,10760.0,1.212394366197183,0.9086585365853659,0.94
+74,Starkist chunk light tuna in oil or water,shelf,0.47,,50330,0,74,334439.0,37.6832676056338,0.43999999999999995,0.47
+74,Starkist chunk light tuna in oil or water,shelf,0.47,,50330,1,75,8531.0,0.9612394366197183,0.9129629629629629,0.94
+74,Starkist chunk light tuna in oil or water,shelf,0.47,,50330,2,76,4813.0,0.5423098591549296,0.9102469135802468,0.94
+74,Starkist chunk light tuna in oil or water,shelf,0.47,,50280,-2,72,29082.0,10.715549005158438,0.5900000000000006,0.59
+74,Starkist chunk light tuna in oil or water,shelf,0.47,,50280,-1,73,3436.0,1.2660280029476787,0.9086585365853659,0.94
+74,Starkist chunk light tuna in oil or water,shelf,0.47,,50280,0,74,108051.0,39.812453942520264,0.43999999999999995,0.47
+74,Starkist chunk light tuna in oil or water,shelf,0.47,,50280,1,75,3152.0,1.16138540899042,0.9129629629629629,0.94
+74,Starkist chunk light tuna in oil or water,shelf,0.47,,50280,2,76,1730.0,0.6374355195283714,0.9102469135802468,0.94
+74,Heritage House chunk light tuna,shelf,1.5,,50414,-2,72,2034.0,1.5816485225505443,1.2900000000000011,1.29
+74,Heritage House chunk light tuna,shelf,1.5,,50414,-1,73,3456.0,2.687402799377916,1.29,1.29
+74,Heritage House chunk light tuna,shelf,1.5,,50414,0,74,2109.0,1.639968895800933,1.4597590361445782,1.5
+74,Heritage House chunk light tuna,shelf,1.5,,50414,1,75,1350.0,1.0497667185069985,1.4629629629629628,1.5
+74,Heritage House chunk light tuna,shelf,1.5,,50414,2,76,830.0,0.645412130637636,1.5811111111111111,1.59
+74,Geisha solid white tuna,shelf,1.39,,50460,-2,72,3259.0,1.1833696441539578,1.4907407407407407,1.45
+74,Geisha solid white tuna,shelf,1.39,,50460,-1,73,4513.0,1.6387073347857661,1.4902439024390244,1.45
+74,Geisha solid white tuna,shelf,1.39,,50460,0,74,6839.0,2.483297022512709,1.39,1.39
+74,Geisha solid white tuna,shelf,1.39,,50460,1,75,5720.0,2.0769789397240377,1.39,1.39
+74,Geisha solid white tuna,shelf,1.39,,50460,2,76,5759.0,2.091140159767611,1.39,1.39

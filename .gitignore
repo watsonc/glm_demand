@@ -1,0 +1,27 @@
+.DS_Store
+.~lock.*
+
+# Raw data (not redistributable); the hand-coded newspaper-ad file is kept
+data/*
+!data/circulars
+data/circulars/*
+!data/circulars/circulars.csv
+
+# Intermediate and regenerable files under work/
+work/dff
+work/dff_holdout.csv
+work/run_logs
+work/run_state
+work/*.log
+work/example_data.csv
+
+# Third-party code, not ours to redistribute
+hortacsu
+grumps
+gandhi_matlab
+
+# Julia compiled artifacts
+**/*.ji
+
+# Written by Grumps.jl when it runs
+_test.todo

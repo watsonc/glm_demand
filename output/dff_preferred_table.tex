@@ -1,0 +1,34 @@
+\begin{tabular}{llrrrrr}
+\toprule
+ & & & & \multicolumn{3}{c}{$|\hat{\varepsilon}|$}\\
+\cmidrule(lr){5-7}
+ & & & & \multicolumn{2}{c}{Revenue-weighted} & \multicolumn{1}{c}{Unweighted}\\
+\cmidrule(lr){5-6}\cmidrule(lr){7-7}
+ & & \multicolumn{1}{c}{$\hat{\overline{\beta}}_p$} & \multicolumn{1}{c}{$\hat{\sigma}_p^2$} & \multicolumn{1}{c}{Harmonic} & \multicolumn{1}{c}{Arithmetic} & \multicolumn{1}{c}{Arithmetic}\\
+\midrule
+\multicolumn{7}{l}{\textit{Price and usual price}}\\
+A & GLM, no instrument & -3.065 & --- & 3.083 & 4.091 & 4.511\\
+ & & {\scriptsize (0.173)} &  & & & \\
+\midrule
+\multicolumn{7}{l}{\textit{Price}}\\
+B & GLM, no instrument & -0.854 & --- & 0.860 & 1.140 & 1.257\\
+ & & {\scriptsize (0.036)} &  & & & \\
+C & \quad + acquisition-cost instrument & -0.344 & --- & 0.346 & 0.459 & 0.506\\
+ & & {\scriptsize (0.024)} &  & & & \\
+D & \quad\quad + price random coefficient & -1.549 & 1.178 & 0.156\textsuperscript{\dag} & 0.191\textsuperscript{\dag} & 0.130\textsuperscript{\dag}\\
+ & & {\scriptsize (0.298)} & {\scriptsize (0.489)} & & & \\
+E & OLS, no instrument & -0.711 & --- & 0.689 & 0.943 & 1.046\\
+ & & {\scriptsize (0.021)} &  & & & \\
+F & Gandhi, acquisition-cost instrument & -0.543 & --- & 0.527 & 0.720 & 0.799\\
+G & GLM, Gandhi utility & -0.442 & --- & 0.445 & 0.590 & 0.650\\
+ & & {\scriptsize (0.040)} &  & & & \\
+\midrule
+\multicolumn{7}{l}{\textit{Memo: previous studies}}\\
+ & \citet{chevalier_kashyap_rossi} (category elasticity) & --- & --- & & \textbf{2.2} & \\
+ & \citet{nevo_hatzitaskos} (price per ounce) & \textbf{-7.86} & --- & 1.149 & 1.473 & 1.751\\
+ & \citet{gandhi_lu_shi}, as published & \textbf{-1.03} & --- & 0.999 & 1.366 & \textbf{1.51}\\
+ & \citet{gandhi_lu_shi}, converged & -0.729 & --- & 0.707 & 0.967 & 1.068\\
+ & \citet{bugni_horowitz_zhang} & \textbf{-1.027} & \textbf{0.001} & 0.996 & 1.362 & 1.505\\
+ & \citet{zhu_ri} (logit, price per ounce) & \textbf{-2.675} & --- & 0.391 & 0.501 & 0.596\\
+\bottomrule
+\end{tabular}

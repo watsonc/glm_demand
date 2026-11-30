@@ -1,0 +1,27 @@
+\begin{tabular}{ll}
+\toprule
+Parameter & Value \\
+\midrule
+\addlinespace
+\multicolumn{2}{l}{\textit{Structure}} \\
+Inside products per market & 50 \\
+Markets & 400 (10 stores $\times$ 40 weeks) \\
+Market size, $n$ & 10, 1e2, 1e3, 1e4 \\
+Trials per scenario & 50 \\
+\addlinespace
+\multicolumn{2}{l}{\textit{Demand}} \\
+$(\overline{\beta}_0, \overline{\beta}_1, \overline{\beta}_2, \overline{\beta}_3)$ & (7.0, 1.5, 1.5, 0.5) \\
+$\overline{\beta}_p$ & $-4.0$ \\
+$\sigma^2_p$ & 1.0 \\
+\addlinespace
+\multicolumn{2}{l}{\textit{Distributions}} \\
+$\alpha_j$ (product fixed effect) & $U\bigl(-\sqrt{0.30},\;\sqrt{0.30}\bigr)$ \\
+$\xi_{jt}$ (demand shock) & $U\bigl(-\sqrt{0.75},\;\sqrt{0.75}\bigr)$ \\
+$\omega_{jt}$ (cost shock) & $U\bigl(-\sqrt{0.45},\;\sqrt{0.45}\bigr)$ \\
+\addlinespace
+\multicolumn{2}{l}{\textit{Supply}} \\
+Marginal cost & Equation \eqref{mc_eq} \\
+$\bm{\eta}$ (cost-shifter coefficients) & (0.1, $-$0.1, $-$0.1) \\
+Pricing & Single-product Bertrand--Nash \\
+\bottomrule
+\end{tabular}

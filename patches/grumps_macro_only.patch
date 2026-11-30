@@ -1,0 +1,61 @@
+diff --git a/src/common/data/all.jl b/src/common/data/all.jl
+index 1ad8f17..7d7d7b3 100644
+--- a/src/common/data/all.jl
++++ b/src/common/data/all.jl
+@@ -100,8 +100,13 @@ function GrumpsData(
+     if isa( s.marketsizes, DataFrame ) && usesmacrodata( e )
+         MustBeInDF( [ v.market, v.marketsize ], s.marketsizes, "market sizes" )
+         nwgmac = NodesWeightsGlobal( macrointegrator( integrators ), dθ, s.draws, v, rngs[1] )
+-        subdfs = groupby( s.draws, v.market )
+-        marketsdrawn = [ subdfs[m][1,v.market] for m ∈ eachindex( subdfs ) ]
++        if isa( s.draws, DataFrame )
++            subdfs = groupby( s.draws, v.market )
++            marketsdrawn = [ subdfs[m][1,v.market] for m ∈ eachindex( subdfs ) ]
++        else
++            subdfs = Any[]
++            marketsdrawn = String[]
++        end
+ 
+         if replicable
+             for m ∈ 1:M
+diff --git a/src/common/data/macro.jl b/src/common/data/macro.jl
+index 47f9d40..2756af1 100644
+--- a/src/common/data/macro.jl
++++ b/src/common/data/macro.jl
+@@ -24,7 +24,8 @@ function GrumpsMacroData( id :: Any, mkt :: AbstractString, N :: Real, dfp :: Ab
+     dθz = size( v.interactions, 1 )
+     𝒳 = zeros( T, J, dθ )
+ 
+-    MustBeInDF( vcat( v.interactions[:,2], v.randomcoefficients, v.share ), dfp, "products" )
++    inter_cols = dθz > 0 ? v.interactions[:,2] : Symbol[]
++    MustBeInDF( vcat( inter_cols, v.randomcoefficients, v.share ), dfp, "products" )
+ 
+     for j ∈ 1:nrow( dfp )
+         for t ∈ 1:dθz
+diff --git a/src/common/integration/macro.jl b/src/common/integration/macro.jl
+index 5c61b5a..c0c901f 100644
+--- a/src/common/integration/macro.jl
++++ b/src/common/integration/macro.jl
+@@ -63,7 +63,8 @@ function NodesWeightsOneMarket( ms :: DefaultMacroIntegrator{T}, dθν :: Int, d
+     n = randn( rng, T, ms.n, dθ )
+     w = fill( 1.0, ms.n )
+     if df ≠ nothing
+-        MustBeInDF( v.interactions[:,1], df, "draws" )
++        dθz_loc = size( v.interactions, 1 )
++        dθz_loc > 0 && MustBeInDF( v.interactions[:,1], df, "draws" )
+         ms.weights == :uniform || MustBeInDF( ms.weights, df, "draws" )
+         nwant = ms.n;  nhave = nrow( df )
+         if ms.n > nrow( df ) 
+diff --git a/src/common/types/variables.jl b/src/common/types/variables.jl
+index 63b2384..6121af5 100644
+--- a/src/common/types/variables.jl
++++ b/src/common/types/variables.jl
+@@ -37,7 +37,7 @@ struct GrumpsVariables <: Variables
+         )
+ 
+         @ensure length( regressors ) ≤ length( instruments )   "underidentified (#regressors > #increments)"
+-        @ensure size( interactions, 1 ) ≥ 1   "need at least one interaction"
++        @ensure size( interactions, 1 ) ≥ 0   "invalid interactions matrix"
+         length( randomcoefficients ) > 2 && advisory( "choosing a large number of random coefficients\n" *
+                     "can be a memory hog if quadrature is used\n" *
+                     "I trust you know what you are doing" )

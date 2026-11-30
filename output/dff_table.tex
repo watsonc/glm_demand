@@ -1,0 +1,22 @@
+\begin{tabular}{llrrrrr}
+\toprule
+ & & \multicolumn{5}{c}{Zero-sales observations retained}\\
+\cmidrule(lr){3-7}
+ & & \multicolumn{1}{c}{Keep all} & \multicolumn{1}{c}{Chain-wide} & \multicolumn{1}{c}{+ run-length} & \multicolumn{1}{c}{+ $p$-value} & \multicolumn{1}{c}{Drop all}\\
+\midrule
+\multicolumn{7}{l}{\textit{Price and usual price}}\\
+A & GLM, no instrument & 4.034 & 4.080 & 4.076 & 4.091 & 4.090\\
+\midrule
+\multicolumn{7}{l}{\textit{Price}}\\
+B & GLM, no instrument & 0.956 & 1.136 & 1.133 & 1.140 & 1.139\\
+C & \quad + acquisition-cost instrument & 0.209 & 0.423 & 0.437 & 0.459 & 0.460\\
+D & \quad\quad + price random coefficient & (+)0.111\textsuperscript{\dag} & 0.146\textsuperscript{\dag} & 0.195\textsuperscript{\dag} & 0.191\textsuperscript{\dag} & 0.197\textsuperscript{\dag}\\
+E & OLS, no instrument &  &  &  &  & 0.943\\
+F & Gandhi, acquisition-cost instrument & 0.967 & 0.996 & 2.425 & 0.720 & 0.653\\
+G & GLM, Gandhi utility & 0.343 & 0.557 & 0.575 & 0.590 & 0.592\\
+\midrule
+\multicolumn{7}{l}{\textit{Sample}}\\
+ & Observations & 957,568 & 911,987 & 889,622 & 866,780 & 861,723\\
+ & Zero-sales retained & 95,845 & 50,264 & 27,899 & 5,057 & 0\\
+\bottomrule
+\end{tabular}
